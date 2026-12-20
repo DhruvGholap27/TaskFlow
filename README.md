@@ -218,8 +218,6 @@ Code0 was used as an assistance tool rather than treated as an automatic source 
 
 The development process included reviewing suggested code changes, inspecting the implementation, and manually checking the application's authentication and task-management workflows.
 
-Screenshots of actual Code0 interactions and supporting evidence are maintained in `docs/code0-activities/evidence/screenshots/`.
-
 ## Testing and Debugging
 
 The application development included manual verification of the following workflows:
