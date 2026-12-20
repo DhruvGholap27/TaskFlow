@@ -179,6 +179,15 @@ All task endpoints require JWT authentication.
 
 Screenshots of the application's main workflows are maintained in `docs/screenshots/`.
 
+### Login Page
+![Login Page](docs/screenshots/LoginPage.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/DashBoard.png)
+
+### Create Task
+![Create Task](docs/screenshots/CreateTask.png)
+
 ## AI Development Experience – Code0
 
 Code0, the VS Code extension provided for the assessment, was used during the development of TaskFlow to assist with code understanding, security review, API analysis, frontend review, and debugging.
